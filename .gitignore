@@ -112,3 +112,47 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ==============================================================================
+# Project Custom Rules (IDE, OS, Android/SDK Secrets, AI Tools)
+# ==============================================================================
+
+# IDE & Editor settings
+.vscode/
+.idea/
+
+# Local scratch & OS junk
+scratch/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Android Signing Keys & Mobile SDK Secrets (NEVER commit to Git)
+*.keystore
+*.keystore.meta
+*.jks
+*.jks.meta
+*.p12
+*.mobileprovision
+google-services.json
+google-services.json.meta
+GoogleService-Info.plist
+GoogleService-Info.plist.meta
+firebase-debug.log
+
+# AI Agent / Coding Assistant configs, instructions & private planning docs
+GEMINI.md
+CLAUDE.md
+AGENTS.md
+/docs/
+.gemini/
+.claude/
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.agent/
+.agents/
+.antigravity/
+.copilot/
+.github/copilot-instructions.md
