@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 1f1c74241cdd84e40a1442e932edbaa7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3186511674367671145
+    second: enemy_goblin_archer_parts_0
+  - first:
+      213: -4366917713901029898
+    second: enemy_goblin_archer_parts_1
+  - first:
+      213: 4894317994538134535
+    second: enemy_goblin_archer_parts_2
+  - first:
+      213: 1185655618662060952
+    second: enemy_goblin_archer_parts_3
+  - first:
+      213: -7709732047497095264
+    second: enemy_goblin_archer_parts_4
+  - first:
+      213: -8892893683728129055
+    second: enemy_goblin_archer_parts_5
+  - first:
+      213: -4320778390799584367
+    second: enemy_goblin_archer_parts_6
+  - first:
+      213: -7599084967739750772
+    second: enemy_goblin_archer_parts_7
+  - first:
+      213: 1270787786960323086
+    second: enemy_goblin_archer_parts_8
+  - first:
+      213: 2364001552939308131
+    second: enemy_goblin_archer_parts_9
+  - first:
+      213: 6188777741915140013
+    second: enemy_goblin_archer_parts_10
+  - first:
+      213: 4836739260700768148
+    second: enemy_goblin_archer_parts_11
+  - first:
+      213: 568810683000664145
+    second: enemy_goblin_archer_parts_12
+  - first:
+      213: -1411999037202584173
+    second: enemy_goblin_archer_parts_13
+  - first:
+      213: 5158260497193326117
+    second: enemy_goblin_archer_parts_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_0
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 726
+        width: 380
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7940ea8d38c37c3d0800000000000000
+      internalID: -3186511674367671145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 759
+        width: 161
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f57193e9779563c0800000000000000
+      internalID: -4366917713901029898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_2
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 593
+        width: 245
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c6f3ae84c1ce340800000000000000
+      internalID: 4894317994538134535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 373
+        width: 151
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8935c48d08b447010800000000000000
+      internalID: 1185655618662060952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_4
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 523
+        width: 169
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a79d7bfc87810590800000000000000
+      internalID: -7709732047497095264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_5
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 477
+        width: 92
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3e11caf48169480800000000000000
+      internalID: -8892893683728129055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_6
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 296
+        width: 117
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193f43f22f28904c0800000000000000
+      internalID: -4320778390799584367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_7
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 304
+        width: 108
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c868cd7cb70aa8690800000000000000
+      internalID: -7599084967739750772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_8
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 334
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02cca262ceb2a110800000000000000
+      internalID: 1270787786960323086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_9
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 390
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3645b6b23ee9ec020800000000000000
+      internalID: 2364001552939308131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_10
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 100
+        width: 148
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf22b41194f2e550800000000000000
+      internalID: 6188777741915140013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_11
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 100
+        width: 148
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49731414bbc8f1340800000000000000
+      internalID: 4836739260700768148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_12
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 100
+        width: 148
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150b3b07d42d4e700800000000000000
+      internalID: 568810683000664145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_13
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 100
+        width: 148
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39da8545b52976ce0800000000000000
+      internalID: -1411999037202584173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_goblin_archer_parts_14
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 100
+        width: 148
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5265322b792d59740800000000000000
+      internalID: 5158260497193326117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_goblin_archer_parts_0: -3186511674367671145
+      enemy_goblin_archer_parts_1: -4366917713901029898
+      enemy_goblin_archer_parts_10: 6188777741915140013
+      enemy_goblin_archer_parts_11: 4836739260700768148
+      enemy_goblin_archer_parts_12: 568810683000664145
+      enemy_goblin_archer_parts_13: -1411999037202584173
+      enemy_goblin_archer_parts_14: 5158260497193326117
+      enemy_goblin_archer_parts_2: 4894317994538134535
+      enemy_goblin_archer_parts_3: 1185655618662060952
+      enemy_goblin_archer_parts_4: -7709732047497095264
+      enemy_goblin_archer_parts_5: -8892893683728129055
+      enemy_goblin_archer_parts_6: -4320778390799584367
+      enemy_goblin_archer_parts_7: -7599084967739750772
+      enemy_goblin_archer_parts_8: 1270787786960323086
+      enemy_goblin_archer_parts_9: 2364001552939308131
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

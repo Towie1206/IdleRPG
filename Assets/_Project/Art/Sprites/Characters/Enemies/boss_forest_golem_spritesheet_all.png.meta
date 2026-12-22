@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: d288274f70d164d4b9fa21a88d5d30a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8117557991451850647
+    second: boss_forest_golem_spritesheet_all_0
+  - first:
+      213: -2108881337729269814
+    second: boss_forest_golem_spritesheet_all_1
+  - first:
+      213: 3934116328652086285
+    second: boss_forest_golem_spritesheet_all_2
+  - first:
+      213: 3792606705626766235
+    second: boss_forest_golem_spritesheet_all_3
+  - first:
+      213: 5714769315997343727
+    second: boss_forest_golem_spritesheet_all_4
+  - first:
+      213: -6722878652794558037
+    second: boss_forest_golem_spritesheet_all_5
+  - first:
+      213: -7114963880765133018
+    second: boss_forest_golem_spritesheet_all_6
+  - first:
+      213: -6289720826528845767
+    second: boss_forest_golem_spritesheet_all_7
+  - first:
+      213: 1160367695393645329
+    second: boss_forest_golem_spritesheet_all_8
+  - first:
+      213: 2677148372289741973
+    second: boss_forest_golem_spritesheet_all_9
+  - first:
+      213: -9014310560488983287
+    second: boss_forest_golem_spritesheet_all_10
+  - first:
+      213: 4684839626119620842
+    second: boss_forest_golem_spritesheet_all_11
+  - first:
+      213: -5786294894593094853
+    second: boss_forest_golem_spritesheet_all_12
+  - first:
+      213: -2458244172887444432
+    second: boss_forest_golem_spritesheet_all_13
+  - first:
+      213: -7128850827876227559
+    second: boss_forest_golem_spritesheet_all_14
+  - first:
+      213: -8006190941786846633
+    second: boss_forest_golem_spritesheet_all_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1183
+        width: 307
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797fe1c0cfb57a070800000000000000
+      internalID: 8117557991451850647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_1
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 1183
+        width: 310
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf323fb89fbbb2e0800000000000000
+      internalID: -2108881337729269814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_2
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1182
+        width: 302
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c1f5205f9c89630800000000000000
+      internalID: 3934116328652086285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_3
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1183
+        width: 310
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bd5a564bb02a430800000000000000
+      internalID: 3792606705626766235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 798
+        width: 307
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefd25d2a60fe4f40800000000000000
+      internalID: 5714769315997343727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_5
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 799
+        width: 297
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9af101c7983b2a0800000000000000
+      internalID: -6722878652794558037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_6
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 798
+        width: 337
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f62411c02924d90800000000000000
+      internalID: -7114963880765133018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_7
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 799
+        width: 293
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9303f5e8b3c66b8a0800000000000000
+      internalID: -6289720826528845767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 415
+        width: 307
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113e6c465447a1010800000000000000
+      internalID: 1160367695393645329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_9
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 414
+        width: 315
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594685da244272520800000000000000
+      internalID: 2677148372289741973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_10
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 415
+        width: 300
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905700b1e4cb6e280800000000000000
+      internalID: -9014310560488983287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_11
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 415
+        width: 288
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8a88091d4e30140800000000000000
+      internalID: 4684839626119620842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 30
+        width: 321
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b4f125373f2bfa0800000000000000
+      internalID: -5786294894593094853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_13
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 31
+        width: 306
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034bed7f2ff82edd0800000000000000
+      internalID: -2458244172887444432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_14
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 30
+        width: 302
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91620bb31fb311d90800000000000000
+      internalID: -7128850827876227559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_forest_golem_spritesheet_all_15
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 31
+        width: 341
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a48dec1cb44e090800000000000000
+      internalID: -8006190941786846633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_forest_golem_spritesheet_all_0: 8117557991451850647
+      boss_forest_golem_spritesheet_all_1: -2108881337729269814
+      boss_forest_golem_spritesheet_all_10: -9014310560488983287
+      boss_forest_golem_spritesheet_all_11: 4684839626119620842
+      boss_forest_golem_spritesheet_all_12: -5786294894593094853
+      boss_forest_golem_spritesheet_all_13: -2458244172887444432
+      boss_forest_golem_spritesheet_all_14: -7128850827876227559
+      boss_forest_golem_spritesheet_all_15: -8006190941786846633
+      boss_forest_golem_spritesheet_all_2: 3934116328652086285
+      boss_forest_golem_spritesheet_all_3: 3792606705626766235
+      boss_forest_golem_spritesheet_all_4: 5714769315997343727
+      boss_forest_golem_spritesheet_all_5: -6722878652794558037
+      boss_forest_golem_spritesheet_all_6: -7114963880765133018
+      boss_forest_golem_spritesheet_all_7: -6289720826528845767
+      boss_forest_golem_spritesheet_all_8: 1160367695393645329
+      boss_forest_golem_spritesheet_all_9: 2677148372289741973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
