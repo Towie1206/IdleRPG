@@ -27,8 +27,10 @@ public class Bootstrapper : MonoBehaviour
         Services = new ServiceContainer(); // Tạo tủ chứa các hệ thống lõi
 
         GameEventBus gameEventBus = new GameEventBus(); // Tạo loa phát sự kiện duy nhất của game
+        HeroStatSystem statSystem = new HeroStatSystem(gameEventBus);
 
         Services.Register<GameEventBus>(gameEventBus); // Cất loa phát sự kiện vào tủ để nơi khác lấy ra dùng
+        Services.Register<HeroStatSystem>(statSystem);
     }
 
     private void Start()
