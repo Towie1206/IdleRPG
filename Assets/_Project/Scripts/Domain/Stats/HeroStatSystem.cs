@@ -13,8 +13,8 @@ public class HeroStatSystem
     public HeroStatSystem(GameEventBus eventBus)
     {
         this.gameEventBus = eventBus;
-        stats.Add(StatType.ATK, new Stat(12));
-        stats.Add(StatType.HP, new Stat(110));
+        stats.Add(StatType.ATK, new Stat(5));
+        stats.Add(StatType.HP, new Stat(30));
         stats.Add(StatType.ASPD, new Stat(1.0));
         stats.Add(StatType.CRIT, new Stat(0.05));
         stats.Add(StatType.Armor, new Stat(0));

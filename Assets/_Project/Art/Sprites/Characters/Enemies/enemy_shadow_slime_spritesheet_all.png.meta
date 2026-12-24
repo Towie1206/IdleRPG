@@ -132,7 +132,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 128
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -156,7 +156,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -210,12 +210,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 788
-        width: 185
-        height: 123
+        x: 0
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -232,12 +232,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_1
       rect:
         serializedVersion: 2
-        x: 287
-        y: 788
-        width: 179
-        height: 134
+        x: 256
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -254,12 +254,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_2
       rect:
         serializedVersion: 2
-        x: 548
-        y: 788
-        width: 188
-        height: 119
+        x: 512
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -276,12 +276,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_3
       rect:
         serializedVersion: 2
-        x: 805
-        y: 788
-        width: 194
-        height: 111
+        x: 768
+        y: 768
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -298,12 +298,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_4
       rect:
         serializedVersion: 2
-        x: 275
-        y: 548
-        width: 181
-        height: 142
+        x: 0
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -320,12 +320,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_5
       rect:
         serializedVersion: 2
-        x: 539
-        y: 558
-        width: 182
-        height: 121
+        x: 256
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -342,12 +342,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_6
       rect:
         serializedVersion: 2
-        x: 666
-        y: 669
-        width: 14
-        height: 13
+        x: 512
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -364,12 +364,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_7
       rect:
         serializedVersion: 2
-        x: 936
-        y: 629
-        width: 15
-        height: 13
+        x: 768
+        y: 512
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -386,12 +386,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_8
       rect:
         serializedVersion: 2
-        x: 38
-        y: 532
-        width: 202
-        height: 96
+        x: 0
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -408,12 +408,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_9
       rect:
         serializedVersion: 2
-        x: 712
-        y: 591
-        width: 15
-        height: 14
+        x: 256
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -430,12 +430,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_10
       rect:
         serializedVersion: 2
-        x: 789
-        y: 532
-        width: 218
-        height: 92
+        x: 512
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -452,12 +452,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_11
       rect:
         serializedVersion: 2
-        x: 34
-        y: 276
-        width: 185
-        height: 123
+        x: 768
+        y: 256
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -474,12 +474,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_12
       rect:
         serializedVersion: 2
-        x: 523
-        y: 276
-        width: 220
-        height: 116
+        x: 0
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -496,12 +496,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_13
       rect:
         serializedVersion: 2
-        x: 647
-        y: 384
-        width: 14
-        height: 13
+        x: 256
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -518,12 +518,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_14
       rect:
         serializedVersion: 2
-        x: 811
-        y: 276
-        width: 170
-        height: 135
+        x: 512
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -540,12 +540,12 @@ TextureImporter:
       name: enemy_shadow_slime_spritesheet_all_15
       rect:
         serializedVersion: 2
-        x: 305
-        y: 275
-        width: 196
-        height: 91
+        x: 768
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -558,275 +558,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_16
-      rect:
-        serializedVersion: 2
-        x: 969
-        y: 315
-        width: 15
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 061d3c7cec83ffc30800000000000000
-      internalID: 4395294222102810976
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_17
-      rect:
-        serializedVersion: 2
-        x: 60
-        y: 20
-        width: 150
-        height: 130
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d006b20dbc215ecd0800000000000000
-      internalID: -2529594949118500851
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_18
-      rect:
-        serializedVersion: 2
-        x: 219
-        y: 141
-        width: 14
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ef26d4df081bd1210800000000000000
-      internalID: 1305394634570949374
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_19
-      rect:
-        serializedVersion: 2
-        x: 214
-        y: 97
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8269cec7ffd7512a0800000000000000
-      internalID: -6767364328788290008
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_20
-      rect:
-        serializedVersion: 2
-        x: 300
-        y: 20
-        width: 188
-        height: 81
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20dead73fa9332550800000000000000
-      internalID: 6134810542127901954
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_21
-      rect:
-        serializedVersion: 2
-        x: 221
-        y: 64
-        width: 15
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d117190b9935c67a0800000000000000
-      internalID: -6382634652333412067
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_22
-      rect:
-        serializedVersion: 2
-        x: 561
-        y: 20
-        width: 172
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 446e11be8c89682f0800000000000000
-      internalID: -970920680947063228
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_23
-      rect:
-        serializedVersion: 2
-        x: 474
-        y: 43
-        width: 16
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cc9f901d10bc5de50800000000000000
-      internalID: 6833591218267093452
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_24
-      rect:
-        serializedVersion: 2
-        x: 786
-        y: 20
-        width: 219
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a213145dbc77b3670800000000000000
-      internalID: 8519534837441311018
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_25
-      rect:
-        serializedVersion: 2
-        x: 532
-        y: 23
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 054bd67ea0d5385f0800000000000000
-      internalID: -755658011054328752
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_26
-      rect:
-        serializedVersion: 2
-        x: 546
-        y: 29
-        width: 16
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3c09ae8bee2e8a4b0800000000000000
-      internalID: -5428839835862658877
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy_shadow_slime_spritesheet_all_27
-      rect:
-        serializedVersion: 2
-        x: 732
-        y: 24
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ed8339889d9e6ea50800000000000000
-      internalID: 6550179828565489886
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 3236a63a405b2d04ab76aea9885aec6d
     internalID: 0
     vertices: []
     indices: 
@@ -834,7 +570,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       enemy_shadow_slime_spritesheet_all_0: -3380928565591104142
       enemy_shadow_slime_spritesheet_all_1: -3483850959096802279
@@ -844,19 +582,7 @@ TextureImporter:
       enemy_shadow_slime_spritesheet_all_13: -6677154976655498498
       enemy_shadow_slime_spritesheet_all_14: 918530415510791691
       enemy_shadow_slime_spritesheet_all_15: -6543348219360172818
-      enemy_shadow_slime_spritesheet_all_16: 4395294222102810976
-      enemy_shadow_slime_spritesheet_all_17: -2529594949118500851
-      enemy_shadow_slime_spritesheet_all_18: 1305394634570949374
-      enemy_shadow_slime_spritesheet_all_19: -6767364328788290008
       enemy_shadow_slime_spritesheet_all_2: -2511741593562522660
-      enemy_shadow_slime_spritesheet_all_20: 6134810542127901954
-      enemy_shadow_slime_spritesheet_all_21: -6382634652333412067
-      enemy_shadow_slime_spritesheet_all_22: -970920680947063228
-      enemy_shadow_slime_spritesheet_all_23: 6833591218267093452
-      enemy_shadow_slime_spritesheet_all_24: 8519534837441311018
-      enemy_shadow_slime_spritesheet_all_25: -755658011054328752
-      enemy_shadow_slime_spritesheet_all_26: -5428839835862658877
-      enemy_shadow_slime_spritesheet_all_27: 6550179828565489886
       enemy_shadow_slime_spritesheet_all_3: -481074837133192093
       enemy_shadow_slime_spritesheet_all_4: -4232105297330653260
       enemy_shadow_slime_spritesheet_all_5: -3499080206047421649

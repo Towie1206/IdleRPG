@@ -96,7 +96,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 128
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -120,7 +120,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -174,12 +174,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_0
       rect:
         serializedVersion: 2
-        x: 22
-        y: 1183
-        width: 307
-        height: 299
+        x: 0
+        y: 1152
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,12 +196,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_1
       rect:
         serializedVersion: 2
-        x: 411
-        y: 1183
-        width: 310
-        height: 309
+        x: 384
+        y: 1152
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,12 +218,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_2
       rect:
         serializedVersion: 2
-        x: 788
-        y: 1182
-        width: 302
-        height: 292
+        x: 768
+        y: 1152
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -240,12 +240,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_3
       rect:
         serializedVersion: 2
-        x: 1172
-        y: 1183
-        width: 310
-        height: 295
+        x: 1152
+        y: 1152
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -262,12 +262,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_4
       rect:
         serializedVersion: 2
-        x: 28
-        y: 798
-        width: 307
-        height: 282
+        x: 0
+        y: 768
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -284,12 +284,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_5
       rect:
         serializedVersion: 2
-        x: 408
-        y: 799
-        width: 297
-        height: 310
+        x: 384
+        y: 768
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -306,12 +306,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_6
       rect:
         serializedVersion: 2
-        x: 785
-        y: 798
-        width: 337
-        height: 281
+        x: 768
+        y: 768
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -328,12 +328,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_7
       rect:
         serializedVersion: 2
-        x: 1184
-        y: 799
-        width: 293
-        height: 312
+        x: 1152
+        y: 768
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -350,12 +350,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_8
       rect:
         serializedVersion: 2
-        x: 22
-        y: 415
-        width: 307
-        height: 299
+        x: 0
+        y: 384
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -372,12 +372,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_9
       rect:
         serializedVersion: 2
-        x: 429
-        y: 414
-        width: 315
-        height: 265
+        x: 384
+        y: 384
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -394,12 +394,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_10
       rect:
         serializedVersion: 2
-        x: 796
-        y: 415
-        width: 300
-        height: 279
+        x: 768
+        y: 384
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -416,12 +416,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_11
       rect:
         serializedVersion: 2
-        x: 1177
-        y: 415
-        width: 288
-        height: 285
+        x: 1152
+        y: 384
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -438,12 +438,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_12
       rect:
         serializedVersion: 2
-        x: 39
-        y: 30
-        width: 321
-        height: 296
+        x: 0
+        y: 0
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -460,12 +460,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_13
       rect:
         serializedVersion: 2
-        x: 429
-        y: 31
-        width: 306
-        height: 260
+        x: 384
+        y: 0
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -482,12 +482,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_14
       rect:
         serializedVersion: 2
-        x: 823
-        y: 30
-        width: 302
-        height: 221
+        x: 768
+        y: 0
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -504,12 +504,12 @@ TextureImporter:
       name: boss_forest_golem_spritesheet_all_15
       rect:
         serializedVersion: 2
-        x: 1175
-        y: 31
-        width: 341
-        height: 157
+        x: 1152
+        y: 0
+        width: 384
+        height: 384
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -526,7 +526,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6af46e61720c36047b3a28c94ead2957
     internalID: 0
     vertices: []
     indices: 
@@ -534,7 +534,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":384.0,"y":384.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       boss_forest_golem_spritesheet_all_0: 8117557991451850647
       boss_forest_golem_spritesheet_all_1: -2108881337729269814
