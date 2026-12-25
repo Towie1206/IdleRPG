@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 4236ed504e66b9e4baf8cffef5c6a1a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7149359686197641896
+    second: enemy_cave_bat_parts_0
+  - first:
+      213: 505550085618465230
+    second: enemy_cave_bat_parts_1
+  - first:
+      213: 7089318791686815613
+    second: enemy_cave_bat_parts_2
+  - first:
+      213: -6147571599943075796
+    second: enemy_cave_bat_parts_3
+  - first:
+      213: 3556305095305822667
+    second: enemy_cave_bat_parts_4
+  - first:
+      213: -280098757992768491
+    second: enemy_cave_bat_parts_5
+  - first:
+      213: -1381027189153668377
+    second: enemy_cave_bat_parts_6
+  - first:
+      213: 8585007185960493026
+    second: enemy_cave_bat_parts_7
+  - first:
+      213: 3918867264042980233
+    second: enemy_cave_bat_parts_8
+  - first:
+      213: 6264993310520208626
+    second: enemy_cave_bat_parts_9
+  - first:
+      213: 3431755209887855408
+    second: enemy_cave_bat_parts_10
+  - first:
+      213: -5300679468342707130
+    second: enemy_cave_bat_parts_11
+  - first:
+      213: 8505649188111425005
+    second: enemy_cave_bat_parts_12
+  - first:
+      213: 2788383211919403559
+    second: enemy_cave_bat_parts_13
+  - first:
+      213: 4024528947004156024
+    second: enemy_cave_bat_parts_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_0
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 724
+        width: 245
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85df0bc8e3f58cc90800000000000000
+      internalID: -7149359686197641896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_1
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 685
+        width: 331
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9f475df13140700800000000000000
+      internalID: 505550085618465230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_2
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 398
+        width: 200
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f7ef551e1526260800000000000000
+      internalID: 7089318791686815613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_3
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 435
+        width: 258
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28fc1a73307faaa0800000000000000
+      internalID: -6147571599943075796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_4
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 417
+        width: 84
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc18d9e54a88a5130800000000000000
+      internalID: 3556305095305822667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_5
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 373
+        width: 105
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c10d3e9a3ec1cf0800000000000000
+      internalID: -280098757992768491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_6
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 499
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2e655a61b95dce0800000000000000
+      internalID: -1381027189153668377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_7
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 460
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efd951ec82142770800000000000000
+      internalID: 8585007185960493026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 325
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983503b730d926630800000000000000
+      internalID: 3918867264042980233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_9
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 321
+        width: 74
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc61c9f83ab1f650800000000000000
+      internalID: 6264993310520208626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_10
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 161
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03336716e2b00af20800000000000000
+      internalID: 3431755209887855408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_11
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 80
+        width: 161
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cf9359b143076b0800000000000000
+      internalID: -5300679468342707130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_12
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 71
+        width: 161
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded98792fd22a0670800000000000000
+      internalID: 8505649188111425005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_13
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 80
+        width: 161
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a6e1cf1c352b620800000000000000
+      internalID: 2788383211919403559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_cave_bat_parts_14
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 80
+        width: 161
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878a57221cff9d730800000000000000
+      internalID: 4024528947004156024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_cave_bat_parts_0: -7149359686197641896
+      enemy_cave_bat_parts_1: 505550085618465230
+      enemy_cave_bat_parts_10: 3431755209887855408
+      enemy_cave_bat_parts_11: -5300679468342707130
+      enemy_cave_bat_parts_12: 8505649188111425005
+      enemy_cave_bat_parts_13: 2788383211919403559
+      enemy_cave_bat_parts_14: 4024528947004156024
+      enemy_cave_bat_parts_2: 7089318791686815613
+      enemy_cave_bat_parts_3: -6147571599943075796
+      enemy_cave_bat_parts_4: 3556305095305822667
+      enemy_cave_bat_parts_5: -280098757992768491
+      enemy_cave_bat_parts_6: -1381027189153668377
+      enemy_cave_bat_parts_7: 8585007185960493026
+      enemy_cave_bat_parts_8: 3918867264042980233
+      enemy_cave_bat_parts_9: 6264993310520208626
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
