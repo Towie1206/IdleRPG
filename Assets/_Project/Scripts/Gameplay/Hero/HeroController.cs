@@ -13,6 +13,8 @@ public class HeroController : MonoBehaviour, IDamageable
 
     public bool IsAlive => currentHp > 0;
     public bool HasValidTarget => currentTarget != null && currentTarget.IsAlive;
+    public Animator anim { get; private set; }
+    private static readonly int AttackSpeedHash = Animator.StringToHash("attackSpeedMultiplier");
 
     private IDamageable currentTarget;
     private StateMachine stateMachine;
@@ -25,9 +27,10 @@ public class HeroController : MonoBehaviour, IDamageable
 
     private void Awake()
     {
+        anim = GetComponent<Animator>();
         stateMachine = new StateMachine();
-        moveState = new HeroMoveState(this);
-        attackState = new HeroAttackState(this);
+        moveState = new HeroMoveState(this, "move");
+        attackState = new HeroAttackState(this, "attack");
     }
 
     private void Start()
@@ -107,6 +110,11 @@ public class HeroController : MonoBehaviour, IDamageable
         Gizmos.DrawLine(transform.position, transform.position + Vector3.right * atkRange);
     }
 
+
+    public void SyncAttackSpeed()
+    {
+        anim?.SetFloat(AttackSpeedHash, (float)statSystem.GetEffectiveAttackSpeed());
+    }
     public void ChangeToMoveState()
     {
         stateMachine.ChangeState(moveState);

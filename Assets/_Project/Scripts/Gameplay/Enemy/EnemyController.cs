@@ -24,12 +24,15 @@ public class EnemyController : MonoBehaviour, IDamageable
     private EnemyMoveState moveState;
     private EnemyAttackState attackState;
 
+    public Animator anim { get; private set; }
+
 
     private void Awake()
     {
+        anim = GetComponent<Animator>();
         stateMachine = new StateMachine();
-        moveState = new EnemyMoveState(this);
-        attackState = new EnemyAttackState(this);
+        moveState = new EnemyMoveState(this, "move");
+        attackState = new EnemyAttackState(this, "attack");
     }
 
     private void OnEnable()
