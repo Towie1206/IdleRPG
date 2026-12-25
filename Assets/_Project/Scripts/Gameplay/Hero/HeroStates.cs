@@ -14,11 +14,13 @@ public class HeroMoveState : IState
     public void Enter()
     {
         currentHero.anim?.SetBool(animBoolHash, true);
+        currentHero.SetRunning(true);
     }
 
     public void Exit()
     {
         currentHero.anim?.SetBool(animBoolHash, false);
+        currentHero.SetRunning(false);
     }
 
     public void Tick(float deltaTime)

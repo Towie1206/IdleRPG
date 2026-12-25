@@ -11,6 +11,7 @@ public class GameEventBus
     public event Action<int> OnStageChanged;
     public event Action OnHeroStatChanged;
     public event Action OnMissionChanged;
+    public event Action<bool> OnHeroRunningChanged;
 
     public void Clear() // hủy đăng kí ở tất cả mọi nơi
     {
@@ -20,6 +21,7 @@ public class GameEventBus
         OnStageChanged = null;
         OnHeroStatChanged = null;
         OnMissionChanged = null;
+        OnHeroRunningChanged = null;
     }
 
     public void GoldChanged(double value)
@@ -50,5 +52,10 @@ public class GameEventBus
     public void MissionChanged()
     {
         OnMissionChanged?.Invoke();
+    }
+
+    public void HeroRunningChanged(bool isRunning)
+    {
+        OnHeroRunningChanged?.Invoke(isRunning);
     }
 }

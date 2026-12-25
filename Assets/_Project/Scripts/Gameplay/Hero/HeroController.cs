@@ -97,6 +97,8 @@ public class HeroController : MonoBehaviour, IDamageable
         stateMachine.SwitchOffStateMachine();
 
         gameObject.SetActive(false);
+
+        SetRunning(false);
     }
 
     private void Update()
@@ -125,4 +127,8 @@ public class HeroController : MonoBehaviour, IDamageable
         stateMachine.ChangeState(attackState);
     }
 
+    public void SetRunning(bool isRunning)
+    {
+        Bootstrapper.Services?.Get<GameEventBus>()?.HeroRunningChanged(isRunning);
+    }    
 }
